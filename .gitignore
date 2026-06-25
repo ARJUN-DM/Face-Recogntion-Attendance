@@ -1,0 +1,12 @@
+# Virtual Environment
+Face_attendance/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# CSV files
+*.csv
+
+# Images
+Images_attendance/
