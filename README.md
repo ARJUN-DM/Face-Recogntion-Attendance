@@ -131,9 +131,9 @@ Face_Recognition_Attendance/
 ├── basics.py               # Demo script comparing two faces (learning/testing)
 ├── Attendance.csv          # Output log of attendance records
 ├── Images_Attendance/      # Database of known faces (one image per person)
-│   ├── ADII.jpg
-│   ├── Bill_Gates.jpg
-│   └── Elon_Musk.jpg
+│   ├── Person_1.jpg
+│   ├── Person_2.jpg
+│   └── Person_3.jpg
 └── README.md
 ```
 
@@ -162,7 +162,7 @@ pip install opencv-python numpy cmake dlib face_recognition
 ## ▶️ Usage
 
 1. Add a clear, front-facing photo of each person to the `Images_Attendance/` folder.
-   The **filename becomes the person's name** in the attendance log (e.g., `Elon_Musk.jpg` → `ELON_MUSK`).
+   The **filename becomes the person's name** in the attendance log (e.g., `Person_1.jpg` → `PERSON_1`).
 
 2. Run the main application:
 
